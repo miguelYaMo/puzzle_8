@@ -1,0 +1,44 @@
+Nodo con una lista de hijos
+Los estados son las configuraciones del puzzle 8 
+
+Funcionamiento de bpp
+
+Hacer implementacion de nodo con hijos
+
+# Busqueda primero en profundida
+
+def __eq__(self, nodo_extra)
+
+    # En todo lo remoto se usa try
+    try: 
+        #Falta comprobar si nodo extra es un nodo
+        return self.estado == nodo_extra.estado
+    except Exception as e: #Aqui es cualquier error, los errores son gestionables
+        return self.estado == nodo.extra
+
+def bpp(self,meta,visitados=[]): 
+    # Preguntar si ya llegamos a la meta
+    if self.estado == meta: 
+        return [self]             # Significa que soy parte del camino
+
+    # Preguntar si ya lo visitamos
+    if self in visitados
+        reteurn None            # No hay que profundizar mas
+
+    # Si no lo hemos visitado, expandimos el nodo
+    self.genera_hijos()
+
+    # Visitamos el primogenito y luego hijo por hijo 
+    for h in self.genera_hijos: 
+        camino = h.bpp(meta,visitados)
+        if camino != None: 
+            camino.append(self)
+            return camino
+    return None    
+
+
+
+
+
+
+    
